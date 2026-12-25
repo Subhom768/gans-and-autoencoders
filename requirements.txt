@@ -1,0 +1,7 @@
+torch
+numpy
+matplotlib
+rasterio
+tifffile
+wfdb
+jupyterlab
